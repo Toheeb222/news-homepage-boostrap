@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Homepage</title>
+  <script src="scripts/bootstrap.bundle.min.js"></script>
+ <link rel="stylesheet" href="css/bootstrap.css">
+
+  <link rel="stylesheet" href="css/news.css">
+</head>
+<body class="bg-white p-0">
+  <div class="container bg-white my-5">
+    <!-- Header -->
+     <nav>
+    <div class="col-12 navbar navbar-expand-lg">
+      <div class="  container-fluid d-flex mb-4 justify-content-between align-items-center">
+        <a class="navbar-brand fs-1 display-1 fw-bolder" href="#">W.</a>
+        <button 
+          type="button" 
+          class="navbar-toggler d-lg-none" 
+          data-bs-toggle="offcanvas" 
+          data-bs-target="#mobileMenu" 
+          aria-controls="mobileMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse d-none d-lg-flex justify-content-end">
+          <ul class="navbar-nav d-lg-flex gap-5">
+            <li class="nav-item"><a href="#" class="nav-link text-secondary red">Home</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-secondary red">New</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-secondary red">Popular</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-secondary red">Trending</a></li>
+            <li class="nav-item"><a href="#" class="nav-link text-secondary red">Categories</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    </nav>
+
+    <!-- Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" aria-labelledby="offcanvasRightLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasRightLabel">Menu</h5>
+        <button class="btn-close text-reset" type="button" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav d-lg-none nav flex-column">
+          <li class="nav-item"><a href="#" class="nav-link text-secondary red">Home</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-secondary red">New</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-secondary red">Popular</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-secondary red">Trending</a></li>
+          <li class="nav-item"><a href="#" class="nav-link text-secondary red">Categories</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Main -->
+    <div class="col-md-12">
+      <div class="row justify-content-between gap-4">
+        <div class="col-md">
+          <div class="row gap-4">
+            <div class="col-md-12 img-fluid">
+              <img class="img-fluid" src="images/image-web-3-desktop.jpg" alt="Web 3.0">
+            </div>
+            <div class="col-md-12">
+              <div class="row justify-content-between">
+                <div class="col-md-6">
+                  <div class="fw-bolder display-3 bright">The Bright Future of Web 3.0?</div>
+                </div>
+                <div class="col-md">
+                  <div>
+                    <p class="text-secondary">
+                      We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
+                      But is it really fulfilling its promise?
+                    </p>
+                    <div class="text-center fw-bold readmore col-sm-m-0">
+                      READ MORE
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 bg-dark px-3 pb-0">
+          <div><h1 class="fs-1 mb-4 pt-3 new">New</h1></div>
+          <div class="pb-4 mb-4" style="border-bottom: 1px solid bisque;">
+            <p class="whiteP fw-bold">Hydrogen VS Electric Cars</p>
+            <p class="text-secondary fw-light">Will hydrogen-fueled cars ever catch up to EVs?</p>
+          </div>
+          <div class="pb-4 mb-4" style="border-bottom: 1px solid bisque;">
+            <p class="whiteP fw-bold">The Downsides of AI Artistry</p>
+            <p class="text-secondary fw-light">What are the possible adverse effects of on-demand AI image generation?</p>
+          </div>
+          <div class="pb-4 mb-0">
+            <p class="whiteP fw-bold">Is VC Funding Drying Up?</p>
+            <p class="text-secondary fw-light">Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="col-lg-12 mt-5">
+      <div class="row">
+        <div class="col-lg col-12">
+          <div class="row">
+            <div class="col-lg-4 col-5">
+              <img class="img-fluid" src="images/image-retro-pcs.jpg" alt="Retro PCs">
+            </div>
+            <div class="col-lg-8 col-7">
+              <div class="img-fluid">
+                <p class="red-number text-danger fw-bold fs-3">01</p>
+                <p class="text-dark red fw-bold">Reviving Retro PCs</p>
+                <p class="text-secondary">What happens when old PCs are given modern upgrades?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg col-12">
+          <div class="row">
+            <div class="col-lg-4 col-5">
+              <img class="img-fluid" src="images/image-top-laptops.jpg" alt="Top Laptops">
+            </div>
+            <div class="col-lg-8 col-7">
+              <div class="img-fluid">
+                <p class="red-number text-danger fw-bold fs-3">02</p>
+                <p class="text-dark red fw-bold">Top 10 laptops of 2022</p>
+                <p class="text-secondary">Our various picks for various needs and budgets</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg col-12">
+          <div class="row">
+            <div class="col-lg-4 col-5">
+              <img class="img-fluid" src="images/image-gaming-growth.jpg" alt="Gaming Growth">
+            </div>
+            <div class="col-lg-8 col-7 img-fluid">
+              <div class="img-fluid">
+                <p class="red-number text-danger fw-bold fs-3">03</p>
+                <p class="text-dark red fw-bold">The growth of gaming</p>
+                <p class="text-secondary">How the pandemic has sparked fresh opportunities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
